@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "id": "snGMnv8aoR",
+      "title": "Barang 1",
+      "description": "Deskripsi barang 1 - edit",
+      "createdAt": "2026-05-06T01:47:58.534Z",
+      "updatedAt": "2026-05-06T03:28:47.853Z"
+    },
+    {
+      "id": "OYPwD-N0jB",
+      "title": "Barang 2",
+      "description": "Deskripsi barang 2",
+      "createdAt": "2026-05-06T01:48:53.900Z",
+      "updatedAt": "2026-05-06T01:48:53.900Z"
+    },
+    {
+      "id": "01KQXNYHXKY9C8RVRPSR0JZEWD",
+      "title": "Barang Baru",
+      "description": "Ini deskripsi barang baru",
+      "createdAt": "2026-05-06T03:40:18.741Z",
+      "updatedAt": "2026-05-06T03:40:18.741Z"
+    }
+  ]
+}
